@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muscle Fuel - Nutrition Guide</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+header {
+    padding: 60px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+}
+
+h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #cbd5f5;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 30px;
+    background: #22c55e;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+section {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #020617;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>💪 Muscle Fuel</h1>
+    <p class="subtitle">
+        The Complete Nutrition Guide for Muscle Growth
+    </p>
+    <a href="#" class="btn">Download E-Book</a>
+</header>
+
+<section>
+    <h2>📘 What You’ll Learn</h2>
+    <div class="features">
+        <div class="card">✔ How to build muscle with proper nutrition</div>
+        <div class="card">✔ Exact calories & macro calculations</div>
+        <div class="card">✔ Meal timing for maximum growth</div>
+        <div class="card">✔ Best supplements backed by science</div>
+    </div>
+</section>
+
+<section>
+    <h2>🔥 Why This Guide?</h2>
+    <p>
+        This is not another generic fitness ebook. "Muscle Fuel" is a complete,
+        evidence-based system designed to help you build muscle efficiently,
+        recover faster, and optimize your performance.
+    </p>
+</section>
+
+<section>
+    <h2>📊 Inside the Book</h2>
+    <ul>
+        <li>Caloric Surplus Explained</li>
+        <li>Protein, Carbs & Fats Breakdown</li>
+        <li>Meal Plans (2800–3500 kcal)</li>
+        <li>Supplements Guide</li>
+        <li>Progress Tracking System</li>
+    </ul>
+</section>
+
+<section style="text-align:center;">
+    <h2>🚀 Start Building Muscle Today</h2>
+    <a href="#" class="btn">Get Your Copy</a>
+</section>
+
+<footer>
+    © 2026 Muscle Fuel. All rights reserved.
+</footer>
+
+</body>
+</html>
